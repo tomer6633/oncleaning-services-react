@@ -1,0 +1,25 @@
+export const business = {
+  name: 'ON Cleaning Services',
+  tagline: 'Satisfaction Guaranteed. Unbeatable Rates.',
+  subTagline: 'Reliable residential cleaning in London, ON — honest pricing, consistent results, and a satisfaction guarantee every time.',
+  phone: '226-577-3686',
+  phoneLink: 'tel:+12265773686',
+  address: 'Serving All of London, ON',
+  neighborhood: 'London, ON',
+  instagram: 'https://www.instagram.com/oncleaning_services/',
+  heroImage: 'https://images.unsplash.com/photo-1527515545081-5db817172677?w=1400&q=80',
+  services: [
+    { name: 'Regular House Cleaning', desc: 'Consistent weekly or biweekly cleans that keep your home fresh without lifting a finger.', image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80', slug: 'regular', needsBooking: true },
+    { name: 'Deep Cleaning', desc: 'Full top-to-bottom deep clean — every surface, appliance, baseboard and corner covered.', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80', slug: 'deep', needsBooking: true },
+    { name: 'Move-In / Move-Out', desc: 'Spotless transitions — leave your old place clean and start your new one fresh.', image: 'https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80', slug: 'move', needsBooking: true },
+    { name: 'Apartment Cleaning', desc: 'Affordable apartment cleans tailored for small to mid-sized units. Perfect for busy professionals.', image: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=800&q=80', slug: 'apartment', needsBooking: true },
+    { name: 'Commercial Cleaning', desc: 'Office and small business cleaning on your schedule, so your workspace is always client-ready.', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80', slug: 'commercial', needsBooking: true },
+    { name: 'Post-Renovation Clean', desc: 'Construction dust, debris and residue cleared out after your renovation is done.', image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80', slug: 'post-reno', needsBooking: true },
+  ],
+  reviews: [
+    { name: 'Maria S.', text: 'Professional, reliable and incredibly thorough. My apartment has never been this clean. Would not use anyone else.', stars: 5 },
+    { name: 'Kevin L.', text: 'Unbeatable rates and the quality matches. They showed up on time, worked efficiently and left the place spotless.', stars: 5 },
+    { name: 'Dana M.', text: 'I use ON Cleaning every two weeks — they always go above and beyond. Satisfaction guarantee is real.', stars: 5 },
+  ],
+  stats: [{ label: 'Satisfaction Guarantee', value: '✓' }, { label: 'Unbeatable Rates', value: '✓' }, { label: 'London, ON', value: '📞' }],
+}
